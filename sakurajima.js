@@ -1,18 +1,18 @@
 // 自動生成された桜島・フェリー最新公式データ
 window.SAKURAJIMA_DATA = {
   "status": "success",
-  "fetchedAt": "2027-01-02T20:53:43.443170+09:00",
-  "fetchedAtDisplay": "2027年01月02日 20:53",
+  "fetchedAt": "2027-01-03T02:47:47.543761+09:00",
+  "fetchedAtDisplay": "2027年01月03日 02:47",
   "volcano": {
     "alertLevel": "レベル3（入山規制）",
     "alertColor": "warning",
     "latestEruption": null,
     "ashfallForecast": {
       "title": "降灰予報（定時）",
-      "updated": "2027-01-02T11:00:00Z",
-      "reportTime": "2027-01-02T20:00:00+09:00",
-      "text": "現在、桜島は噴火警戒レベル３（入山規制）です。桜島で噴火が発生した場合には、２日２１時から２４時までは火口から東方向、３日０９時から１２時までは火口から南東方向に降灰が予想されます。",
-      "link": "https://www.data.jma.go.jp/developer/xml/data/20270102110039_0_VFVO53_010000.xml"
+      "updated": "2027-01-02T17:00:00Z",
+      "reportTime": "2027-01-03T02:00:00+09:00",
+      "text": "現在、桜島は噴火警戒レベル３（入山規制）です。桜島で噴火が発生した場合には、３日０９時から１２時までは火口から南東方向に降灰が予想されます。",
+      "link": "https://www.data.jma.go.jp/developer/xml/data/20270102170039_0_VFVO53_010000.xml"
     },
     "touristImpact": "湯之平展望所、有村溶岩展望所など海岸沿いの主要観光スポットは火口2km規制外のため通常通り観光可能です。",
     "windDirection": "気象庁の降灰予報による風向き・降灰予想エリアをご確認ください。",
@@ -22,7 +22,7 @@ window.SAKURAJIMA_DATA = {
     "status": "最新の運航状況は公式SNSで確認してください",
     "badge": "info",
     "note": "鹿児島市船舶局公式案内：運航の再開や見合わせ、車両乗船待ちなどのリアルタイム運航状況は公式SNS（X）にて発信されています。",
-    "checkedAt": "2027年01月02日 20:53",
+    "checkedAt": "2027年01月03日 02:47",
     "officialNotice": "運航状況は公式SNSをご確認ください（鹿児島市船舶局公式）",
     "officialUrl": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/",
     "officialStatusUrl": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/unko_jokyo/unkojyokyo.html",
